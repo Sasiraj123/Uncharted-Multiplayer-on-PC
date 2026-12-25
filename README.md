@@ -1,16 +1,22 @@
 <p align="center">
-  <img src="images/banner.png" alt="Uncharted 3 multiplayer is back, on PC" width="100%">
+  <img src="images/banner.jpg" alt="Uncharted 3 multiplayer is now on PS4, with PC crossplay. GoldHEN required on PS4. Free fan project" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/Uncharted-Multiplayer-PC.zip"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-WINDOWS-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="56"></a>
+  <a href="https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/Uncharted-Multiplayer-PC.zip"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-WINDOWS-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="40"></a>
   &nbsp;
-  <a href="https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/UnchartedMultiplayer-x86_64.AppImage"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-LINUX%20(BETA)-e95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux (beta)" height="56"></a>
-  &nbsp;
-  <a href="https://discord.gg/f24UDZ7aug"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord" height="56"></a>
+  <a href="https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/UnchartedMultiplayer-x86_64.AppImage"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-LINUX%20(BETA)-e95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux (beta)" height="40"></a>
 </p>
 
-<p align="center"><b>The Uncharted 3 multiplayer, playable online again on PC: free, on our own servers, and updated often.</b></p>
+<p align="center">
+  <a href="https://gamecontentcreator.com/ps4/"><img src="https://img.shields.io/badge/PLAY-ON%20PS4-0070d1?style=for-the-badge&logo=playstation&logoColor=white" alt="Play on PS4" height="40"></a>
+  &nbsp;
+  <a href="https://discord.gg/f24UDZ7aug"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord" height="40"></a>
+</p>
+
+<p align="center"><b>The Uncharted 3 multiplayer, playable online again on PC and PS4: free, on our own servers, and updated often.</b></p>
+
+<p align="center">PC and PS4 players play together. Website: <a href="https://gamecontentcreator.com/">gamecontentcreator.com</a></p>
 
 ---
 
@@ -18,16 +24,16 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="images/shot_trainwreck.jpg" alt="Nathan Drake (Uncharted 4) on Train Wreck"><br><sub>Nathan Drake (Uncharted 4) on Train Wreck</sub></td>
-    <td width="50%"><img src="images/shot_molten.jpg" alt="Molten"><br><sub>Molten</sub></td>
+    <td width="50%"><img src="images/yemen_sam.jpg" alt="Sam Drake (Uncharted 4) on the rooftops of Yemen"><br><sub>Sam Drake (Uncharted 4) on the rooftops of Yemen</sub></td>
+    <td width="50%"><img src="images/airstrip_jump.jpg" alt="Airstrip: jumping from the truck to the plane"><br><sub>Airstrip: jumping from the truck to the plane</sub></td>
   </tr>
   <tr>
-    <td><img src="images/shot_london.jpg" alt="An online match on London"><br><sub>An online match on London</sub></td>
-    <td><img src="images/shot_lobby.jpg" alt="A full Team Objective lobby"><br><sub>A full Team Objective lobby</sub></td>
+    <td><img src="images/molten_ruins.jpg" alt="Molten Ruins"><br><sub>Molten Ruins</sub></td>
+    <td><img src="images/london_snow.jpg" alt="Snow on London Streets, for the Christmas event"><br><sub>Snow on London Streets, for the Christmas event</sub></td>
   </tr>
   <tr>
-    <td><img src="images/shot_u4.jpg" alt="Uncharted 4 characters in the character menu"><br><sub>Uncharted 4 characters</sub></td>
-    <td><img src="images/shot_checkpoint.jpg" alt="Checkpoint, a map from The Last of Us"><br><sub>New map: Checkpoint, from The Last of Us</sub></td>
+    <td><img src="images/yemen_drake.jpg" alt="Nathan Drake (Uncharted 4) in Yemen"><br><sub>Nathan Drake (Uncharted 4) in Yemen</sub></td>
+    <td><img src="images/airstrip_trucks.jpg" alt="Airstrip: firing from the ramp of the plane"><br><sub>Airstrip: firing from the ramp of the plane</sub></td>
   </tr>
 </table>
 
@@ -40,7 +46,7 @@
 - **Uncharted 4 characters and rifles**, unlocked by events.
 - **A new map: Checkpoint, from The Last of Us** (custom games, PC players).
 - **Your profile on our server**, like on PS3: character, loadouts, purchases, rank and stats follow your player name on any PC.
-- **Leaderboards and season stats**, and tournaments like on PS3 (first season coming soon).
+- **Leaderboards and season stats**, and regular tournaments, like on PS3.
 - **Friends and messages**: friend requests, a friends list with what everyone is playing, messages, invites, and **voice chat through Discord**, from an in-game menu (PS button or F1).
 - **Up to 4K**, windowed or full screen, with a controller or keyboard and mouse.
 - **The voices in 10 languages.**
@@ -62,7 +68,7 @@
 1. **[Download `Uncharted-Multiplayer-PC.zip`](https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/Uncharted-Multiplayer-PC.zip)** and unzip it anywhere.
 2. Run **`Uncharted Multiplayer.exe`**.
 3. Show it your game folder, then pick your player name. It is yours for good: your progress is saved with it.
-4. The first launch downloads the multiplayer data (a few GB, checked file by file).
+4. The first launch downloads the multiplayer data (about 8.7 GB, checked file by file).
 5. **Play Online**, and come say hi on **[Discord](https://discord.gg/f24UDZ7aug)**.
 
 ### Linux (beta)
@@ -72,6 +78,21 @@
 3. Wine is included, nothing else to install. The first launch installs the same package as on Windows, then it works the same way.
 
 It is our first Linux version: tell us on Discord how it runs on your distribution.
+
+---
+
+## 🕹️ PS4 (first version)
+
+PS4 and PC players meet in the same matches. You need:
+
+- A **PS4 with GoldHEN**. Without it, it does not work.
+- **Your own copy** of *Uncharted: The Nathan Drake Collection* on this PS4, with its **1.02** update.
+- **10 GB free** on the PS4.
+- A **Windows 10 or 11 PC** on the same network, to install it.
+
+**[Download it and follow the guide: gamecontentcreator.com/ps4](https://gamecontentcreator.com/ps4/)**
+
+It is our first PS4 version, tested on one PS4 only: tell us on Discord how it goes on yours.
 
 ---
 
