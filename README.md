@@ -6,6 +6,8 @@
   <a href="https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/Uncharted-Multiplayer-PC.zip"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-WINDOWS-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="40"></a>
   &nbsp;
   <a href="https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/UnchartedMultiplayer-x86_64.AppImage"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-LINUX%20(BETA)-e95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux (beta)" height="40"></a>
+  &nbsp;
+  <a href="https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/UnchartedMultiplayer-macOS.zip"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-MAC%20(BETA)-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac (beta)" height="40"></a>
 </p>
 
 <p align="center">
@@ -78,6 +80,17 @@
 3. Wine is included, nothing else to install. The first launch installs the same package as on Windows, then it works the same way.
 
 It is our first Linux version: tell us on Discord how it runs on your distribution.
+
+### Mac (beta)
+
+You need a Mac with an **Apple chip (M1 or newer)**, **macOS 26** or newer, and about **25 GB free** on top of your game files. Intel Macs cannot run it.
+
+1. **[Download `UnchartedMultiplayer-macOS.zip`](https://github.com/Sasiraj123/Uncharted-Multiplayer-on-PC/releases/latest/download/UnchartedMultiplayer-macOS.zip)**, open it, and drag the app into **Applications**.
+2. Open the app. macOS blocks it the first time, because it has no paid Apple signature: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+3. If it asks for Rosetta 2, install it, then open the app again.
+4. Wait 1 to 5 minutes. The launcher opens, then it works the same way as on Windows. Your Mac's disk is called **Z:**.
+
+It is still slow, and it can freeze or close. Two Macs have played with an earlier version of this app, but nobody has tried this new one yet: tell us on Discord how it goes.
 
 ---
 
