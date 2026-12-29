@@ -121,9 +121,12 @@ It is our first PS4 version, tested on one PS4 only: tell us on Discord how it g
 
 ## 🎮 PS3 players
 
-The PS3 version is online again too, on our servers: on your PS3, **Settings → Network Settings → Internet Connection Settings → Custom → DNS Manual**, then **Primary DNS `89.168.33.77`**, **Secondary DNS `1.1.1.1`**.
+PS3, PS4 and PC players now play in the same matches (first version).
 
-> PS3 and PC play on separate servers: PS3 players meet PS3 players, PC players meet PC players.
+You need a modded PS3 (CFW with Cobra, or HEN), Uncharted 3 with update 1.19, and the file `U3_CrossPlay_01.05.pkg`.
+
+- **Download and steps:** https://gamecontentcreator.com/ps3/
+- **DNS and help:** the #ps3-guide channel on our [Discord](https://discord.gg/f24UDZ7aug)
 
 ---
 
